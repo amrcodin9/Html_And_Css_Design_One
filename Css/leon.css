@@ -413,6 +413,12 @@ body{
    }
 } if you want disapper the before and after */ 
 
+@media (max-width: 991px) {
+  .about .about-content .image::after {
+    display: none;
+  }
+}
+
 .about .about-content .text {
    flex-basis: calc(100% - 500px);
 }
